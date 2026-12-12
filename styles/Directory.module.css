@@ -104,3 +104,19 @@
   font-size: 0.8rem;
   font-weight: 700;
 }
+
+/* Phones */
+@media (max-width: 640px) {
+  .panel {
+    padding: 1.1rem;
+  }
+
+  .controls {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .facultyCard {
+    flex-direction: column;
+  }
+}

@@ -85,3 +85,18 @@
 .announcementList li {
   margin-bottom: 0.4rem;
 }
+
+/* Phones */
+@media (max-width: 640px) {
+  .container {
+    padding: 1.25rem;
+  }
+
+  .title {
+    font-size: 1.4rem;
+  }
+
+  .infoGrid {
+    grid-template-columns: 1fr;
+  }
+}

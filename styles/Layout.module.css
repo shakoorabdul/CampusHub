@@ -91,3 +91,30 @@
     padding: 1rem;
   }
 }
+
+/* Tablets */
+@media (max-width: 860px) {
+  .navLinks {
+    gap: 0.75rem;
+  }
+
+  .main {
+    padding: 1.5rem 1rem;
+  }
+}
+
+/* Small phones */
+@media (max-width: 400px) {
+  .navLinks {
+    gap: 0.25rem;
+  }
+
+  .navLink {
+    padding: 0.35rem 0.7rem;
+    font-size: 0.9rem;
+  }
+
+  .brand {
+    font-size: 1.2rem;
+  }
+}

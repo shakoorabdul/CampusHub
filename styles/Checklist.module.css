@@ -127,3 +127,24 @@
 .deleteBtn:hover {
   background-color: #fee2e2;
 }
+
+/* Phones */
+@media (max-width: 640px) {
+  .panel {
+    padding: 1.1rem;
+  }
+
+  .headerRow {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.4rem;
+  }
+
+  .addForm {
+    flex-direction: column;
+  }
+
+  .addBtn {
+    width: 100%;
+  }
+}
