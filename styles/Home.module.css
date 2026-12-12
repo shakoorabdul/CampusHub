@@ -1,14 +1,29 @@
 .hero {
+  position: relative;
+  overflow: hidden;
   background: linear-gradient(135deg, var(--primary), var(--primary-light));
   color: #ffffff;
-  padding: 2.5rem;
+  padding: 2.75rem;
   border-radius: var(--radius);
   margin-bottom: 2.5rem;
   box-shadow: var(--shadow);
+  border-bottom: 5px solid var(--accent);
+}
+
+/* Decorative circle in the corner of the hero */
+.hero::after {
+  content: "";
+  position: absolute;
+  width: 220px;
+  height: 220px;
+  right: -60px;
+  top: -60px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.08);
 }
 
 .heroTitle {
-  font-size: 2rem;
+  font-size: 2.2rem;
   margin-bottom: 0.75rem;
 }
 
@@ -27,24 +42,26 @@
   justify-content: space-between;
   align-items: center;
   margin-bottom: 1.25rem;
-  border-bottom: 2px solid var(--border-color);
   padding-bottom: 0.5rem;
 }
 
 .sectionTitle {
   font-size: 1.4rem;
   color: var(--primary);
+  border-left: 5px solid var(--accent);
+  padding-left: 0.75rem;
 }
 
 .grid {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(270px, 1fr));
-  gap: 1.25rem;
+  gap: 1.35rem;
 }
 
 .card {
   background-color: var(--bg-card);
   border: 1px solid var(--border-color);
+  border-top: 4px solid var(--primary-light);
   border-radius: var(--radius);
   padding: 1.35rem;
   box-shadow: var(--shadow);
@@ -55,25 +72,27 @@
 }
 
 .card:hover {
-  transform: translateY(-3px);
-  box-shadow: 0 8px 20px rgba(15, 23, 42, 0.1);
+  transform: translateY(-4px);
+  box-shadow: 0 12px 26px rgba(46, 16, 101, 0.14);
 }
 
 .badge {
   display: inline-block;
-  font-size: 0.75rem;
+  font-size: 0.72rem;
   font-weight: 700;
-  padding: 0.2rem 0.6rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  padding: 0.2rem 0.65rem;
   border-radius: 999px;
-  background-color: #dbeafe;
-  color: var(--primary);
+  background-color: #ede9fe;
+  color: var(--primary-light);
   margin-bottom: 0.6rem;
   width: fit-content;
 }
 
 .badgeAnnouncement {
-  background-color: #ccfbf1;
-  color: #0f766e;
+  background-color: var(--accent-soft);
+  color: #b45309;
 }
 
 .cardTitle {
@@ -100,14 +119,15 @@
   background-color: var(--primary-light);
   color: #ffffff;
   font-weight: 600;
-  padding: 0.6rem 1rem;
-  border-radius: 6px;
+  padding: 0.6rem 1.1rem;
+  border-radius: 999px;
   font-size: 0.9rem;
-  transition: background-color 0.2s ease;
+  transition: background-color 0.2s ease, transform 0.2s ease;
 }
 
 .button:hover {
   background-color: var(--primary);
+  transform: translateY(-1px);
 }
 
 .twoColumn {

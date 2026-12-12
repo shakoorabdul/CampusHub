@@ -1,6 +1,7 @@
 .panel {
   background-color: var(--bg-card);
   border: 1px solid var(--border-color);
+  border-top: 4px solid var(--primary-light);
   border-radius: var(--radius);
   padding: 1.5rem;
   box-shadow: var(--shadow);
@@ -27,20 +28,29 @@
 }
 
 .filterBtn {
-  padding: 0.4rem 0.85rem;
+  padding: 0.4rem 0.9rem;
   border-radius: 999px;
   border: 1px solid var(--border-color);
-  background-color: #f1f5f9;
-  color: var(--text-main);
+  background-color: #f3effd;
+  color: var(--primary);
   font-size: 0.85rem;
   font-weight: 600;
   cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.filterBtn:hover {
+  background-color: #e9e2fb;
 }
 
 .activeFilter {
-  background-color: var(--primary);
+  background-color: var(--primary-light);
   color: #ffffff;
-  border-color: var(--primary);
+  border-color: var(--primary-light);
+}
+
+.activeFilter:hover {
+  background-color: var(--primary);
 }
 
 .facultyList {
@@ -51,13 +61,20 @@
 
 .facultyCard {
   border: 1px solid var(--border-color);
-  border-radius: 8px;
-  padding: 1rem;
+  border-left: 4px solid var(--accent);
+  border-radius: 10px;
+  padding: 1rem 1.1rem;
   display: flex;
   justify-content: space-between;
   align-items: flex-start;
   flex-wrap: wrap;
   gap: 0.75rem;
+  background-color: #fffdf8;
+  transition: box-shadow 0.2s ease;
+}
+
+.facultyCard:hover {
+  box-shadow: var(--shadow);
 }
 
 .facultyName {
@@ -79,11 +96,11 @@
 }
 
 .loadBadge {
-  background-color: #eff6ff;
-  color: var(--primary);
-  border: 1px solid #bfdbfe;
-  padding: 0.3rem 0.7rem;
-  border-radius: 6px;
-  font-size: 0.82rem;
-  font-weight: 600;
+  background-color: var(--accent-soft);
+  color: #b45309;
+  border: 1px solid #fcd34d;
+  padding: 0.3rem 0.75rem;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 700;
 }

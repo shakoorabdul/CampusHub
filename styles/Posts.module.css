@@ -1,6 +1,7 @@
 .container {
   background-color: var(--bg-card);
   border: 1px solid var(--border-color);
+  border-top: 5px solid var(--primary-light);
   border-radius: var(--radius);
   padding: 2rem;
   box-shadow: var(--shadow);
@@ -9,10 +10,11 @@
 }
 
 .backBtn {
-  background-color: #f1f5f9;
+  background-color: #f3effd;
+  color: var(--primary);
   border: 1px solid var(--border-color);
   padding: 0.5rem 1rem;
-  border-radius: 6px;
+  border-radius: 999px;
   font-weight: 600;
   cursor: pointer;
   margin-bottom: 1.5rem;
@@ -20,7 +22,7 @@
 }
 
 .backBtn:hover {
-  background-color: #e2e8f0;
+  background-color: #e9e2fb;
 }
 
 .header {
@@ -30,10 +32,10 @@
 }
 
 .codeBadge {
-  background-color: var(--primary);
-  color: #ffffff;
-  padding: 0.25rem 0.65rem;
-  border-radius: 6px;
+  background-color: var(--accent-soft);
+  color: #b45309;
+  padding: 0.25rem 0.75rem;
+  border-radius: 999px;
   font-size: 0.82rem;
   font-weight: 700;
 }
@@ -48,10 +50,11 @@
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
   gap: 1rem;
-  background-color: #f8fafc;
+  background-color: #faf8ff;
   padding: 1rem;
-  border-radius: 8px;
   border: 1px solid var(--border-color);
+  border-left: 4px solid var(--accent);
+  border-radius: 10px;
   margin-bottom: 1.5rem;
 }
 
@@ -70,7 +73,7 @@
 
 .subHeading {
   font-size: 1.15rem;
-  color: var(--primary);
+  color: var(--primary-light);
   margin: 1.25rem 0 0.6rem;
 }
 
