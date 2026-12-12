@@ -10,7 +10,6 @@
   border-bottom: 5px solid var(--accent);
 }
 
-/* Decorative circle in the corner of the hero */
 .hero::after {
   content: "";
   position: absolute;
@@ -33,14 +32,37 @@
   max-width: 720px;
 }
 
+.statsRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 1.4rem;
+}
+
+.statChip {
+  background: rgba(255, 255, 255, 0.14);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  padding: 0.4rem 0.9rem;
+  border-radius: 999px;
+  font-size: 0.85rem;
+  color: #ffffff;
+}
+
+.statChip strong {
+  color: var(--accent);
+  margin-right: 0.25rem;
+}
+
 .section {
   margin-bottom: 2.75rem;
 }
 
 .sectionHeader {
   display: flex;
+  flex-wrap: wrap;
   justify-content: space-between;
   align-items: center;
+  gap: 1rem;
   margin-bottom: 1.25rem;
   padding-bottom: 0.5rem;
 }
@@ -50,6 +72,69 @@
   color: var(--primary);
   border-left: 5px solid var(--accent);
   padding-left: 0.75rem;
+}
+
+.catalogControls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.65rem;
+}
+
+.searchInput {
+  padding: 0.5rem 0.95rem;
+  border: 1px solid var(--border-color);
+  border-radius: 999px;
+  font-size: 0.88rem;
+  min-width: 240px;
+  background-color: var(--bg-card);
+}
+
+.filterPills {
+  display: flex;
+  gap: 0.4rem;
+}
+
+.pillBtn {
+  padding: 0.42rem 0.85rem;
+  border-radius: 999px;
+  border: 1px solid var(--border-color);
+  background-color: #f3effd;
+  color: var(--primary);
+  font-size: 0.82rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.pillBtn:hover {
+  background-color: #e9e2fb;
+}
+
+.pillBtnActive {
+  background-color: var(--primary-light);
+  color: #ffffff;
+  border-color: var(--primary-light);
+}
+
+.emptyState {
+  background-color: var(--bg-card);
+  border: 1px dashed var(--border-color);
+  border-radius: var(--radius);
+  padding: 2rem;
+  text-align: center;
+  color: var(--text-muted);
+}
+
+.resetBtn {
+  margin-top: 0.75rem;
+  background-color: var(--primary-light);
+  color: #ffffff;
+  border: none;
+  padding: 0.5rem 1.1rem;
+  border-radius: 999px;
+  font-weight: 600;
+  cursor: pointer;
 }
 
 .grid {
@@ -113,21 +198,52 @@
   margin-bottom: 1rem;
 }
 
+.cardActions {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+}
+
 .button {
+  flex: 1;
   display: inline-block;
   text-align: center;
   background-color: var(--primary-light);
   color: #ffffff;
   font-weight: 600;
-  padding: 0.6rem 1.1rem;
+  padding: 0.6rem 0.9rem;
   border-radius: 999px;
-  font-size: 0.9rem;
+  font-size: 0.88rem;
   transition: background-color 0.2s ease, transform 0.2s ease;
 }
 
 .button:hover {
   background-color: var(--primary);
   transform: translateY(-1px);
+}
+
+.quickAddBtn {
+  background-color: var(--accent-soft);
+  color: #b45309;
+  border: 1px solid #fcd34d;
+  padding: 0.58rem 0.85rem;
+  border-radius: 999px;
+  font-size: 0.82rem;
+  font-weight: 700;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background-color 0.2s ease;
+}
+
+.quickAddBtn:hover:not(:disabled) {
+  background-color: #fde68a;
+}
+
+.quickAddDone {
+  background-color: #dcfce7;
+  color: #166534;
+  border-color: #86efac;
+  cursor: default;
 }
 
 .twoColumn {
@@ -143,7 +259,6 @@
   }
 }
 
-/* Phones */
 @media (max-width: 640px) {
   .hero {
     padding: 1.75rem 1.25rem;
@@ -160,6 +275,10 @@
 
   .sectionTitle {
     font-size: 1.2rem;
+  }
+
+  .searchInput {
+    min-width: 100%;
   }
 
   .grid {
