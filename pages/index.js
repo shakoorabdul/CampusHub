@@ -3,8 +3,8 @@ import Head from "next/head";
 import Link from "next/link";
 import { coursesAndPosts, facultyList } from "../data/universityData";
 import FacultyDirectory from "../components/FacultyDirectory";
+import EnrollmentChecklist from "../components/EnrollmentChecklist.js";
 import styles from "../styles/Home.module.css";
-import checklistStyles from "../styles/Checklist.module.css";
 
 const DEFAULT_TASKS = [
   { id: 1, text: "Verify prerequisite clearances for CS 301", completed: true },
@@ -247,62 +247,7 @@ export default function HomePage() {
 
       {/* Lifted Enrollment Checklist & Filterable Faculty Directory */}
       <section className={styles.twoColumn}>
-        <div className={checklistStyles.panel}>
-          <div className={checklistStyles.headerRow}>
-            <h3 className={checklistStyles.title}>Enrollment Checklist</h3>
-            <span className={checklistStyles.counter}>
-              {completedCount}/{tasks.length} Done ({progressPercent}%)
-            </span>
-          </div>
-
-          <div className={checklistStyles.progressBar}>
-            <div
-              className={checklistStyles.progressFill}
-              style={{ width: `${progressPercent}%` }}
-            />
-          </div>
-
-          <form onSubmit={handleAddTask} className={checklistStyles.addForm}>
-            <input
-              type="text"
-              placeholder="Add registration step..."
-              value={newTask}
-              onChange={(e) => setNewTask(e.target.value)}
-              className={checklistStyles.input}
-            />
-            <button type="submit" className={checklistStyles.addBtn}>
-              Add
-            </button>
-          </form>
-
-          <ul className={checklistStyles.list}>
-            {tasks.map((task) => (
-              <li key={task.id} className={checklistStyles.item}>
-                <label className={checklistStyles.label}>
-                  <input
-                    type="checkbox"
-                    checked={task.completed}
-                    onChange={() => toggleTask(task.id)}
-                  />
-                  <span
-                    className={task.completed ? checklistStyles.completed : ""}
-                  >
-                    {task.text}
-                  </span>
-                </label>
-                <button
-                  type="button"
-                  onClick={() => deleteTask(task.id)}
-                  className={checklistStyles.deleteBtn}
-                  aria-label="Remove task"
-                >
-                  ✕
-                </button>
-              </li>
-            ))}
-          </ul>
-        </div>
-
+        <EnrollmentChecklist />
         <FacultyDirectory />
       </section>
     </>

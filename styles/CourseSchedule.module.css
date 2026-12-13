@@ -1,0 +1,106 @@
+
+.schedule {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  padding: 26px;
+  margin-top: 24px;
+  box-shadow: 0 5px 18px rgba(30, 41, 59, 0.06);
+}
+
+.schedule h2 {
+  color: #172554;
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin: 0 0 8px;
+}
+
+.schedule > p {
+  color: #64748b;
+  margin-bottom: 22px;
+  line-height: 1.6;
+}
+
+/* Day filters */
+.dayFilter {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 20px 0 24px;
+}
+
+.dayFilter button {
+  padding: 10px 17px;
+  border: 1px solid #e2e8f0;
+  border-radius: 9px;
+  background: #f8fafc;
+  color: #475569;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.dayFilter button:hover {
+  background: #eff6ff;
+  border-color: #93c5fd;
+  color: #2563eb;
+}
+
+.dayFilter button.active {
+  background: #2563eb;
+  color: #ffffff;
+  border-color: #2563eb;
+}
+
+/* Schedule cards */
+.scheduleList {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+}
+
+.course {
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 20px;
+  transition: 0.2s ease;
+}
+
+.course:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 5px 14px rgba(0, 0, 0, 0.07);
+  border-color: #bfdbfe;
+}
+
+.course h3 {
+  color: #1e40af;
+  font-size: 1.1rem;
+  margin: 0 0 15px;
+}
+
+.course p {
+  color: #475569;
+  margin: 10px 0;
+  font-size: 0.92rem;
+  line-height: 1.5;
+}
+
+.course p strong {
+  color: #1e293b;
+}
+
+@media (max-width: 600px) {
+  .schedule {
+    padding: 18px;
+  }
+
+  .dayFilter button {
+    flex: 1;
+  }
+
+  .scheduleList {
+    grid-template-columns: 1fr;
+  }
+}
