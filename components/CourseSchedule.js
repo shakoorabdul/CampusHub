@@ -22,7 +22,7 @@ const initialSchedule = [
   {
     id: 3,
     course: "World History",
-    code: "HIST 150",
+    code: "HIST 110",
     day: "Wednesday",
     time: "1:00 PM - 2:30 PM",
     location: "Room 303",
@@ -38,7 +38,7 @@ const initialSchedule = [
   {
     id: 5,
     course: "Statistics",
-    code: "MATH 250",
+    code: "MATH 330",
     day: "Friday",
     time: "2:00 PM - 3:30 PM",
     location: "Room 505",
