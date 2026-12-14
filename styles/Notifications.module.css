@@ -1,0 +1,147 @@
+.panel {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  padding: 26px;
+  margin-top: 24px;
+  box-shadow: 0 5px 18px rgba(30, 41, 59, 0.06);
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 28px;
+}
+
+.header h1 {
+  color: #172554;
+  font-size: 1.7rem;
+  margin: 0 0 8px;
+}
+
+.header p {
+  color: #64748b;
+  margin: 0;
+}
+
+.header > span {
+  background: #eff6ff;
+  color: #2563eb;
+  padding: 8px 14px;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.actions h2 {
+  font-size: 1.1rem;
+  color: #1e293b;
+}
+
+.actions button,
+.cardActions button {
+  border: none;
+  border-radius: 8px;
+  padding: 9px 13px;
+  background: #eff6ff;
+  color: #2563eb;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.actions button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.list {
+  display: grid;
+  gap: 14px;
+}
+
+.card {
+  padding: 20px;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  background: #ffffff;
+}
+
+.unread {
+  background: #f8fbff;
+  border-left: 4px solid #2563eb;
+}
+
+.cardHeader {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.cardHeader h3 {
+  color: #1e293b;
+  margin: 0 0 8px;
+}
+
+.cardHeader span {
+  color: #64748b;
+  font-size: 0.8rem;
+}
+
+.cardHeader .new {
+  color: #2563eb;
+  font-weight: 700;
+}
+
+.card p {
+  color: #475569;
+  line-height: 1.6;
+}
+
+.card small {
+  color: #94a3b8;
+}
+
+.cardActions {
+  display: flex;
+  gap: 10px;
+  margin-top: 16px;
+}
+
+.empty {
+  padding: 30px;
+  text-align: center;
+  color: #64748b;
+}
+
+.card button:focus-visible,
+.actions button:focus-visible {
+  outline: 3px solid #93c5fd;
+  outline-offset: 3px;
+}
+
+@media (max-width: 600px) {
+  .panel {
+    padding: 17px;
+  }
+
+  .header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .actions {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}

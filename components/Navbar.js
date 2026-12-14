@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { useRouter } from "next/router";
+import NotificationBell from "./NotificationBell";
 import styles from "../styles/Layout.module.css";
 
 export default function Navbar() {
@@ -36,6 +37,7 @@ export default function Navbar() {
           );
         })}
       </ul>
+      <NotificationBell />
     </nav>
   );
 }
