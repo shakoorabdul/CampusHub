@@ -9,6 +9,8 @@ export default function Navbar() {
   const navItems = [
     { href: "/", label: "Home" },
     { href: "/academic-details", label: "Academic Details" },
+    { href: "/planner", label: "Planner" },
+    { href: "/library", label: "Library" },
     { href: "/about", label: "About" },
     { href: "/contact", label: "Contact" },
   ];
