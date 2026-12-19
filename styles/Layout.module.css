@@ -40,6 +40,8 @@
   display: flex;
   gap: 1.5rem;
   list-style: none;
+  flex-wrap: wrap;
+  justify-content: center;
 }
 
 .navLink {
@@ -90,11 +92,21 @@
     gap: 0.75rem;
     padding: 1rem;
   }
+
+  .navLinks {
+    width: 100%;
+  }
 }
 
 /* Tablets */
 @media (max-width: 860px) {
+  .navbar {
+    flex-direction: column;
+    gap: 0.75rem;
+  }
+
   .navLinks {
+    width: 100%;
     gap: 0.75rem;
   }
 
